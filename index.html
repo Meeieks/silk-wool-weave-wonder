@@ -163,6 +163,71 @@ section+section{border-top-color:rgba(100,21,34,.07)}
     padding: 13px 16px;
   }
 }
+
+
+/* Keep the desktop composition on small screens, scaled to fit */
+@media(max-width:560px){
+  .about-grid,.showcase-grid,.specialist-grid{
+    grid-template-columns:1fr 1fr;
+    gap:14px;
+    align-items:center;
+  }
+  .about-grid,.showcase-grid,.specialist-grid{min-width:0}
+  .feature,.feature img{min-height:0;height:100%;aspect-ratio:4/5}
+  .specialist-photo{padding:5px}
+  .specialist-photo img{aspect-ratio:3/4}
+  .gallery{
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    grid-auto-rows:105px;
+    gap:6px;
+  }
+  .gallery-item.tall{grid-row:span 2}
+  .gallery-overlay{padding:22px 6px 6px;font-size:10px;line-height:1.2}
+  .gallery-overlay small{font-size:7px;letter-spacing:.5px}
+  .cleaning-journey,.restoration-journey{
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:7px;
+    margin-top:24px;
+  }
+  .cleaning-column,.restoration-column{
+    min-width:0;
+    padding:0 5px;
+    border-right:1px solid rgba(176,138,74,.28);
+  }
+  .cleaning-column:first-child,.restoration-column:first-child{padding-left:0}
+  .cleaning-column:last-child,.restoration-column:last-child{
+    padding-right:0;border-right:0;
+  }
+  .cleaning-heading,.journey-heading{
+    display:block;
+    min-height:0;
+    text-align:center;
+  }
+  .cleaning-number,.journey-number{
+    width:30px;height:30px;flex-basis:30px;
+    margin:0 auto 8px;font-size:17px;
+  }
+  .cleaning-heading h3,.journey-heading h3{
+    font-size:15px;line-height:1.1;
+  }
+  .cleaning-heading div>span,.journey-heading div>span{
+    font-size:7px;letter-spacing:.6px;line-height:1.25;
+  }
+  .cleaning-line,.journey-line{margin:12px 0}
+  .cleaning-image,.journey-image{height:auto;aspect-ratio:1/1}
+  .cleaning-caption,.journey-caption{
+    font-size:10px;line-height:1.3;margin:6px 0 12px;
+  }
+  .cleaning-copy p{font-size:11px;line-height:1.4;margin-bottom:10px}
+  .cleaning-quote{font-size:14px;padding:12px;margin-top:16px}
+  .journey-videos{grid-template-columns:1fr;gap:10px}
+  .journey-video{width:100%}
+  .journey-video-caption{font-size:10px}
+  .showcase .lead,.about-copy p,.specialist-copy p{font-size:12px;line-height:1.45}
+  .signature,.specialist-tag{font-size:16px}
+  .specialist-name{font-size:19px}
+}
+
 </style>
 </head>
 <body>
